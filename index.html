@@ -6,6 +6,11 @@
   <title>Gráfica Visual Art | Ateliê de Impressão Digital & Comunicação Visual em SP</title>
   <meta name="description" content="Gráfica Visual Art — Rua Aricanga, São Paulo. Impressão digital de alta definição, fachadas 3D, adesivos, envelopamento de frotas e papelaria premium. Orçamento rápido no WhatsApp." />
   <meta name="theme-color" content="#08090c" />
+  <script>
+    if (location.pathname !== '/' && !location.pathname.endsWith('/') && !/\.[a-z0-9]+$/i.test(location.pathname)) {
+      location.replace(location.pathname + '/' + location.search + location.hash);
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -675,12 +680,12 @@
       <div class="nav">
         <a href="#top" class="brand" aria-label="Gráfica Visual Art - início">
           <div class="logo"><span>VA</span></div>
-          <div class="brand-name">Visual Art<small>Ateliê Gráfico • SP</small></div>
+          <div class="brand-name">Visual Art<small>Gráfica &amp; Com. Visual</small></div>
         </a>
         <nav class="nav-links" aria-label="Principal">
-          <a href="#servicos">Acervo & Serviços</a>
+          <a href="#servicos">Serviços</a>
           <a href="#orcamento">Orçamento</a>
-          <a href="#processo">Processo</a>
+          <a href="#processo">Como funciona</a>
           <a href="#faq">Dúvidas</a>
           <a href="#contato">Contato</a>
         </nav>
@@ -694,9 +699,9 @@
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <a href="#servicos">Acervo & Serviços</a>
+    <a href="#servicos">Serviços</a>
     <a href="#orcamento">Orçamento</a>
-    <a href="#processo">Processo</a>
+    <a href="#processo">Como funciona</a>
     <a href="#faq">Dúvidas</a>
     <a href="#contato">Contato</a>
   </div>
@@ -709,17 +714,17 @@
         <div>
           <div class="atelier-pill">
             <span class="dot"></span>
-            RUA ARICANGA • SÃO PAULO • CMYK ATELIÊ
+            RUA ARICANGA • SÃO PAULO • ORÇAMENTO NO WHATSAPP
           </div>
           <h1>
             <span class="line"><span>Sua marca</span></span>
-            <span class="line"><span>como <span class="serif">arte</span> em</span></span>
+            <span class="line"><span>ganha <span class="serif">vida</span> em</span></span>
             <span class="line"><span class="rotator" id="rotator">
               <b class="on">fachadas.</b><b>adesivos.</b><b>banners.</b><b>frotas.</b><b>papelaria.</b>
             </span></span>
           </h1>
           <p class="hero-sub">
-            Impressão digital de alta definição e comunicação visual com olhar artístico. Cor viva, acabamento manual impecável e atendimento direto pelo WhatsApp para empresas e marcas em São Paulo.
+            Impressão digital de alta definição e comunicação visual com acabamento profissional. Cor viva, corte preciso e orçamento direto pelo WhatsApp para empresas e comércios em São Paulo.
           </p>
           <div class="hero-cta">
             <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site da Gráfica Visual Art e gostaria de um orçamento." href="#" target="_blank" rel="noopener">
@@ -730,9 +735,9 @@
           </div>
 
           <div class="hero-meta">
-            <span><i style="background: var(--c)"></i>PROVA &amp; CONFERÊNCIA DE ARTE</span>
+            <span><i style="background: var(--c)"></i>CONFERÊNCIA DE ARTE ANTES DE IMPRIMIR</span>
             <span><i style="background: var(--m)"></i>PEQUENAS &amp; GRANDES TIRAGENS</span>
-            <span><i style="background: var(--y)"></i>ACABAMENTO DE ATELIÊ</span>
+            <span><i style="background: var(--y)"></i>ACABAMENTO PROFISSIONAL</span>
           </div>
         </div>
 
@@ -741,11 +746,11 @@
           <div class="seal" aria-hidden="true">
             <svg viewBox="0 0 132 132">
               <defs><path id="circ" d="M66,66 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0" /></defs>
-              <text font-family="JetBrains Mono" font-weight="600" font-size="10" fill="#f4efe6">
-                <textPath href="#circ" textLength="332" lengthAdjust="spacing">VISUAL ART • SÃO PAULO • IMPRESSÃO FINA •</textPath>
+              <text font-family="JetBrains Mono" font-weight="600" font-size="9.5" fill="#f4efe6">
+                <textPath href="#circ" textLength="332" lengthAdjust="spacing">GRÁFICA RÁPIDA • COMUNICAÇÃO VISUAL • SP •</textPath>
               </text>
             </svg>
-            <div class="core">ATELIÊ<br />CMYK</div>
+            <div class="core">VISUAL<br />ART</div>
           </div>
 
           <div class="proof-frame" id="proofFrame">
@@ -757,7 +762,7 @@
             <div class="proof-header">
               <span style="display:inline-flex;align-items:center;gap:8px;">
                 <span class="reg-mark" style="color: var(--c)"><i></i></span>
-                PROVA #01 — GRANDE FORMATO
+                IMPRESSÃO DIGITAL • GRANDE FORMATO
               </span>
               <div class="cmyk-bar-mini" aria-hidden="true">
                 <i style="background: var(--c)"></i>
@@ -768,7 +773,7 @@
             </div>
 
             <div class="proof-img-box">
-              <img src="assets/hero-atelier.jpg" alt="Impressora plotter industrial da Gráfica Visual Art imprimindo arte em vinil colorido de alta definição" />
+              <img src="assets/hero-atelier.jpg" alt="Impressora plotter de grande formato da Gráfica Visual Art" />
               <div class="proof-caption">
                 <div>
                   <strong>Impressão Digital &amp; Recorte</strong>
@@ -786,8 +791,8 @@
               <i style="background: var(--y)"></i>
             </div>
             <div>
-              <b>Fidelidade de Cor</b>
-              <small>Calibração CMYK real</small>
+              <b>Cores Vivas CMYK</b>
+              <small>Alta definição na impressão</small>
             </div>
           </div>
         </div>
@@ -819,8 +824,8 @@
       <div class="container">
         <div class="s-head">
           <div data-reveal>
-            <div class="eyebrow"><span class="reg-mark"><i></i></span>ACERVO &amp; SERVIÇOS</div>
-            <h2>Cada material pensado para <span class="serif">impressionar</span> de perto.</h2>
+            <div class="eyebrow"><span class="reg-mark"><i></i></span>NOSSOS SERVIÇOS</div>
+            <h2>Soluções gráficas que fazem sua marca <span class="serif">se destacar</span>.</h2>
           </div>
           <p data-reveal style="--d: 0.1s">Clique em qualquer linha abaixo para abrir o WhatsApp com o pedido pré-preenchido e receber valor e prazo.</p>
         </div>
@@ -872,7 +877,7 @@
           <a class="gcard w7 wa-link" data-msg="Olá! Quero orçamento de Fachada ou Placa Comercial." href="#" target="_blank" rel="noopener" data-reveal style="--d: 0.08s">
             <div class="gcard-img"><img src="assets/serv-fachadas.jpg" alt="Fachada comercial moderna em ACM preto com letreiro 3D iluminado" loading="lazy" /></div>
             <div class="gcard-top">
-              <span class="gcard-tag">04 • ARQUITETURA VISUAL</span>
+              <span class="gcard-tag">04 • FACHADAS &amp; PLACAS</span>
               <span class="gcard-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </div>
             <div class="gcard-body">
@@ -886,7 +891,7 @@
           <a class="gcard w8 wa-link" data-msg="Olá! Quero orçamento de Envelopamento de Frota." href="#" target="_blank" rel="noopener" data-reveal>
             <div class="gcard-img"><img src="assets/serv-frotas.jpg" alt="Van envelopada com vinil automotivo preto fosco e grafismos coloridos" loading="lazy" /></div>
             <div class="gcard-top">
-              <span class="gcard-tag">05 • MÍDIA EM MOVIMENTO</span>
+              <span class="gcard-tag">05 • ENVELOPAMENTO</span>
               <span class="gcard-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </div>
             <div class="gcard-body">
@@ -918,7 +923,7 @@
       <div class="container">
         <div class="manifesto" data-reveal>
           <div>
-            <div class="eyebrow"><span class="reg-mark"><i></i></span>CUIDADO DE ATELIÊ</div>
+            <div class="eyebrow"><span class="reg-mark"><i></i></span>QUALIDADE NO ACABAMENTO</div>
             <h3>Não é só imprimir — é fazer sua marca <span class="serif">saltar aos olhos</span>.</h3>
             <p>Antes de ligar a máquina, conferimos cores, sangria, resolução e escolha do material. Assim o que você imaginou na tela sai impecável na lona, no vinil ou no papel.</p>
           </div>
@@ -1010,13 +1015,13 @@
           </div>
           <div class="pstep" data-reveal style="--d: 0.12s">
             <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ec2b7c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-            <h3>2. Prova &amp; aprovação</h3>
+            <h3>2. Conferência e aprovação</h3>
             <p>Revisamos cores, corte e acabamento ideal, e confirmamos o prazo exato.</p>
           </div>
           <div class="pstep" data-reveal style="--d: 0.24s">
             <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#f5c044" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg></div>
-            <h3>3. Impressão &amp; retirada</h3>
-            <p>Produzimos com qualidade de ateliê e avisamos assim que estiver pronto.</p>
+            <h3>3. Impressão e entrega</h3>
+            <p>Produzimos com alta definição e avisamos assim que seu material estiver pronto.</p>
           </div>
         </div>
       </div>
